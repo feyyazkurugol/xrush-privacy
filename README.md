@@ -6,17 +6,17 @@ XRush, ABK Pixel tarafından geliştirilen bir mobil bulmaca oyunudur. Bu sayfa,
 
 ## Topladığımız veriler
 
-XRush'ın mevcut sürümü hiçbir kişisel veri toplamaz, saklamaz veya paylaşmaz. Oyun internet bağlantısı kullanmaz. Oyun ilerlemeniz (bölüm, puan, ayarlar) yalnızca kendi cihazınızda saklanır ve oyunu kaldırdığınızda silinir.
+XRush sizden doğrudan kişisel bilgi (ad, e-posta, telefon) istemez. Oyun ilerlemeniz (bölüm, puan, ayarlar) yalnızca kendi cihazınızda saklanır.
 
-## Reklamlar ve uygulama içi satın alma
+## Reklamlar
 
-Gelecek sürümlerde oyunda reklam gösterilebilir ve uygulama içi satın alma sunulabilir. Bu durumda:
+Oyunda Google AdMob aracılığıyla reklam gösterilir. Reklamların sunulması ve ölçülmesi için Google; reklam kimliği, cihaz bilgisi, yaklaşık konum ve reklam etkileşimi gibi verileri kendi gizlilik politikasına göre toplayıp işleyebilir: https://policies.google.com/privacy
 
-- Reklamlar Google AdMob aracılığıyla gösterilir. Google; reklam kimliği, cihaz bilgisi ve yaklaşık konum gibi verileri kendi gizlilik politikasına göre işleyebilir: https://policies.google.com/privacy
-- Satın alma işlemleri Google Play tarafından yürütülür. Ödeme bilgileriniz bize ulaşmaz.
+Kişiselleştirilmiş reklamları telefonunuzun Ayarlar → Google → Reklamlar bölümünden kapatabilir veya reklam kimliğinizi sıfırlayabilirsiniz.
 
-Bu özellikler eklendiğinde bu politika güncellenecektir.
+## Uygulama içi satın alma
 
+Gelecek sürümlerde uygulama içi satın alma sunulabilir. Satın alma işlemleri Google Play tarafından yürütülür; ödeme bilgileriniz bize ulaşmaz.
 ## Çocuklar
 
 XRush 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.
