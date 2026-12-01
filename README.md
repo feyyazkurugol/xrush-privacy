@@ -35,9 +35,11 @@ Sorularınız için Google Play'deki XRush sayfasında yer alan geliştirici ile
 
 Last updated: December 1, 2026
 
-XRush is a mobile puzzle game developed by ABK Pixel.
+XXRush does not ask you for personal information. Game progress is stored only on your device.
 
-The current version of XRush does not collect, store or share any personal data and does not use an internet connection. Game progress is stored only on your device and is deleted when you uninstall the game.
+The game shows ads through Google AdMob. To serve and measure ads, Google may collect and process data such as the advertising ID, device information, approximate location and ad interactions under its own privacy policy (https://policies.google.com/privacy). You can turn off ad personalization or reset your advertising ID in your phone's Settings → Google → Ads.
+
+Future versions may offer in-app purchases, which are processed by Google Play; payment details never reach us.
 
 Future versions may show ads through Google AdMob and offer in-app purchases through Google Play. In that case Google may process data such as the advertising ID, device information and approximate location under its own privacy policy (https://policies.google.com/privacy). Payment details are handled by Google Play and never reach us. This policy will be updated when these features are added.
 
